@@ -23,4 +23,4 @@ Welcome to the Android-PIN-Bruteforce wiki!
 ### Motorola G5 Plus
 This phone needs CTRL+ESC to be sent as a prompt string.
 It allows 5 attempts per 30 seconds until 10 incorrect attempts is reached, after that it allows 1 attempt per 30 seconds.
-
+See https://github.com/urbanadventurer/Android-PIN-Bruteforce/issues/9
