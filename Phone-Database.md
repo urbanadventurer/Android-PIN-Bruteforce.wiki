@@ -13,7 +13,7 @@ Welcome to the Android-PIN-Bruteforce wiki!
 
 | Make         | Model       | Release year  | Android Version   | Tested with  |
 |--------------|-------------|---------------|-------------------|--------------|
-| Motorola     | G5 Plus     | 2017          | 7.0 OS            | v0.1         |
+| Motorola     | G5 Plus     | 2017          | 7.0               | v0.1         |
 |              |             |               |                   |              |
 
 
