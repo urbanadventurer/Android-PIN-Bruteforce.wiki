@@ -7,8 +7,11 @@ Welcome to the Android-PIN-Bruteforce wiki!
 | --------------|-------------|---------------|-------------------|--------------|
 | Samsung       | S5          | 2014          | 6.0.1             | v0.1         |
 |               |             |               |                   |              |
+| Samsung       | S7 Edge     | 2016          | 6.0.1             | v0.1         |
+|               |             |               |                   |              |
 | LG            | Nexus 5     | 2013          | 6.0.1             | v0.1         |
 |               |             |               |                   |              |
+
 
 ## List of unsupported phones
 
@@ -16,7 +19,8 @@ Welcome to the Android-PIN-Bruteforce wiki!
 |--------------|-------------|---------------|-------------------|--------------|
 | Motorola     | G5 Plus     | 2017          | 7.0               | v0.1         |
 |              |             |               |                   |              |
-
+| HTC          | One M8      | 2014          | 5.01              | v0.1         |
+|              |             |               |                   |              |
 
 
 ## Comments about specific phones
