@@ -21,7 +21,7 @@ Welcome to the Android-PIN-Bruteforce wiki!
 |              |             |               |                   |              |
 | HTC          | One M8      | 2014          | 5.01              | v0.1         |
 |              |             |               |                   |              |
-
+| LG           | K20         | 2019          | 9.0               | v0.1         |
 
 ## Comments about specific phones
 
