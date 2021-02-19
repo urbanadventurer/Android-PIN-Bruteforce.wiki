@@ -9,6 +9,8 @@ Welcome to the Android-PIN-Bruteforce wiki!
 |               |             |               |                   |              |
 | Samsung       | S7 Edge     | 2016          | 6.0.1             | v0.1         |
 |               |             |               |                   |              |
+| Samsung       | S7          | 2016          | 8.01              | V0.1         |
+|               |             |               |                   |              |
 | LG            | Nexus 5     | 2013          | 6.0.1             | v0.1         |
 |               |             |               |                   |              |
 
