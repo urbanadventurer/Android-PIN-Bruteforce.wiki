@@ -13,6 +13,8 @@ Welcome to the Android-PIN-Bruteforce wiki!
 |               |             |               |                   |              |
 | Samsung       | S7          | 2016          | 8.01              | V0.1         |
 |               |             |               |                   |              |
+| Samsung       | J7          | 2015          | 6.01              | V0.1         |
+|               |             |               |                   |              |
 | Samsung       | A50         | 2019          | 10.0              | V0.1         |
 |               |             |               |                   |              |
 | Samsung       | A5          | 2014          | 7.0               | V0.1         |
