@@ -5,7 +5,7 @@ Welcome to the Android-PIN-Bruteforce wiki!
 
 | Make          | Model       | Release year  | Android Version   | Tested with  | Config options          |
 | --------------|-------------|---------------|-------------------|--------------|--------------------------
-| Samsung       | S5          | 2014          | 6.0.1             | v0.1         |                         |
+| Samsung       | S5          | 2014          | 6.0.1             | v0.1         | config.samsung          |
 |               |             |               |                   |              |                         |
 | Samsung       | S7 Edge     | 2016          | 6.0.1             | v0.1         |                         |
 |               |             |               |                   |              |                         |
