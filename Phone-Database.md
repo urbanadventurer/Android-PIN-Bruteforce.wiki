@@ -21,6 +21,7 @@ Welcome to the Android-PIN-Bruteforce wiki!
 |               |             |               |                   |              |                         |
 | LG            | Nexus 5     | 2013          | 6.0.1             | v0.1         |                         |
 |               |             |               |                   |              |                         |
+| Motorola      | E6          | 2019          | 9.0               | v0.1         | 1 sec CD, 1 att. every 60 after 40 incorrect        |
 
 
 ## List of unsupported phones
@@ -28,8 +29,6 @@ Welcome to the Android-PIN-Bruteforce wiki!
 | Make         | Model       | Release year  | Android Version   | Tested with  | Config options          |
 |--------------|-------------|---------------|-------------------|--------------|-------------------------|
 | Motorola     | G5 Plus     | 2017          | 7.0               | v0.1         |                         |
-|              |             |               |                   |              |                         |
-| Motorola     | E6          | 2019          | 9.0               | v0.1         |                         |
 |              |             |               |                   |              |                         |
 | HTC          | One M8      | 2014          | 5.01              | v0.1         |                         |
 |              |             |               |                   |              |                         |
