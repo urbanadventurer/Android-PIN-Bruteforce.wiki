@@ -13,7 +13,7 @@ Welcome to the Android-PIN-Bruteforce wiki!
 | Samsung       | J7          | 2015          | 6.01              | @v1adf       |                         |                           |
 | Samsung       | A5          | 2014          | 7.0               | @v1adf       |                         |                           |
 | LG            | Nexus 5     | 2013          | 6.0.1             | @v1adf       |                         |                           |
-| Motorola      | G4 Plus     | 2016          | 7.0               | @urbanadventurer        | config.motorola-moto-g4 | 105                       |
+| Motorola      | G4 Plus     | 2016          | 7.0               | @urbanadventurer        | config.motorola-moto-g4 | 650                       |
 
 
 ## List of unsupported phones
