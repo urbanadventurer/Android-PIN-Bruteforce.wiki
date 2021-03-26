@@ -38,6 +38,8 @@ Motorola E6
 
 ## Motorola Sequence
 
+I do not have a Motorola G5 Plus to test with, so I cannot confirm that this is correct.
+
 I've had a look at the numbers `35,65,125,245` given by @odorisiogallo in #9 and there appears to be a pattern of `15*2**n + 5` where n is the position in the series.
 
 I can use ruby to output the next numbers in the series.
