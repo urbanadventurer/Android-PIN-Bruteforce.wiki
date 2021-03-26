@@ -3,8 +3,9 @@ Welcome to the Android-PIN-Bruteforce wiki!
 
 ## List of supported phones
 
+
 | Make          | Model       | Release year  | Android Version   | Tested with  | Config options          | Max Incorrect PINs tested |
-| --------------|-------------|---------------|-------------------|--------------|---------------------------------------------------- |
+| --------------|-------------|---------------|-------------------|--------------|-------------------------|-------------------------- |
 | Samsung       | S5          | 2014          | 6.0.1             | v0.1         | config.samsung          | 1500                      |
 |               |             |               |                   |              |                         |                           |
 | Samsung       | S7 Edge     | 2016          | 6.0.1             | v0.1         |                         |                           |
