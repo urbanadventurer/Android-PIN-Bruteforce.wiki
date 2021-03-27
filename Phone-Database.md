@@ -9,7 +9,6 @@ Welcome to the Android-PIN-Bruteforce wiki!
 | Samsung       | S5          | 2014          | 6.0.1             | @urbanadventurer         | config.samsung          | 1500                      |
 | Samsung       | S7 Edge     | 2016          | 6.0.1             | @v1adf       |                         |                           |
 | Samsung       | S8          | 2017          | 9.0               | @v1adf       |                         |                           |
-| Samsung       | S7          | 2016          | 8.01              | @v1adf       |                         |                           |
 | Samsung       | J7          | 2015          | 6.01              | @v1adf       |                         |                           |
 | Samsung       | A5          | 2014          | 7.0               | @v1adf       |                         |                           |
 | LG            | Nexus 5     | 2013          | 6.0.1             | @v1adf       |                         |                           |
@@ -26,13 +25,13 @@ Welcome to the Android-PIN-Bruteforce wiki!
 | Motorola     | E6          | 2019          | 9.0               | @v1adf         |                         |
 | Motorola     | G5 Plus     | 2017          | 7.0               | @odorisiogallo |                         |
 | Samsung      | A50         | 2019          | 10.0              | @v1adf         |                         |
-
+| Samsung      | S7          | 2016          | 8.01              | @v1adf         |                         |
 
 ## Comments about specific phones
 
 Motorola E6
 
-1 sec CD, 1 att. every 60 after 40 incorrect
+1 second cooldown, 1 attack every 60 after 40 incorrect
 
 
 
