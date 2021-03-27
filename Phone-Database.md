@@ -39,16 +39,16 @@ Motorola E6
 
 I do not have a Motorola G5 Plus to test with, so I cannot confirm that this is correct.
 
-@odorisiogallo shared a number sequence of the cooldown timing in issue #9 and the delays appears to follow a pattern of `15*2**n` where n is the position in the series.
+@odorisiogallo shared a number sequence of the cooldown timing in issue #9. The lockscreen delays appear to follow the exponential pattern, 15 x 2<sup>n</sup>, where n denotes the nth term in the series. 
 
-I can use ruby to output the next numbers in the series.
+The following Ruby script generates the series of delays up to 25 terms.
 ```
 irb(main):001:0> (1..25).map { |n|  15*2**n  }
 => [30, 60, 120, 240, 480, 960, 1920, 3840, 7680, 15360, 30720, 61440, 122880, 245760, 491520, 983040, 1966080, 3932160, 7864320, 15728640, 31457280, 62914560, 125829120, 251658240, 503316480]
 irb(main):002:0>
 ```
 
-To see how long that is I used this script
+The following script translates these delay times from seconds into days, hours, minutes, and seconds.
 
 ```
 # from https://gist.github.com/shunchu/3175001
