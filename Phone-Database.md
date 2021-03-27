@@ -39,12 +39,13 @@ Motorola E6
 
 I do not have a Motorola G5 Plus to test with, so I cannot confirm that this is correct.
 
-I've had a look at the numbers `35,65,125,245` given by @odorisiogallo in #9 and there appears to be a pattern of `15*2**n + 5` where n is the position in the series.
+@odorisiogallo shared a number sequence of the cooldown timing in issue #9 and the delays appears to follow a pattern of `15*2**n` where n is the position in the series.
 
 I can use ruby to output the next numbers in the series.
 ```
-(1..25).map { |n|  15*2**n + 5 }
-=> [35, 65, 125, 245, 485, 965, 1925, 3845, 7685, 15365, 30725, 61445, 122885, 245765, 491525, 983045, 1966085, 3932165, 7864325, 15728645, 31457285, 62914565, 125829125, 251658245, 503316485]
+irb(main):001:0> (1..25).map { |n|  15*2**n  }
+=> [30, 60, 120, 240, 480, 960, 1920, 3840, 7680, 15360, 30720, 61440, 122880, 245760, 491520, 983040, 1966080, 3932160, 7864320, 15728640, 31457280, 62914560, 125829120, 251658240, 503316480]
+irb(main):002:0>
 ```
 
 To see how long that is I used this script
@@ -61,7 +62,7 @@ def formatted_duration(total_seconds)
     "#{days}d #{hours}h #{minutes}min #{seconds}s"
 end
 
-(1..25).each { |x|  seconds = 15*2**x + 5;  puts "#{x}\t#{seconds}\t\t#{formatted_duration(seconds)}" }
+irb(main):014:0> (1..25).each { |x|  seconds = 15*2**x + 5;  puts "#{x}\t#{seconds}\t\t#{formatted_duration(seconds)}" }
 1	35		0d 0h 0min 35s
 2	65		0d 0h 1min 5s
 3	125		0d 0h 2min 5s
