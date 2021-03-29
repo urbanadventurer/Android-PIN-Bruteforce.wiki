@@ -11,7 +11,7 @@ Welcome to the Android-PIN-Bruteforce wiki!
 | Samsung       | A5          | 2014          | 7.0               | @v1adf       |                         |                           |
 | LG            | Nexus 5     | 2013          | 6.0.1             | @v1adf       |                         |                           |
 | Motorola      | G4 Plus     | 2016          | 7.0               | @urbanadventurer        | config.motorola-moto-g4 | 1001                       |
-
+| Motorola      | G5 Plus     | 2017          | 7.0               | @odorisiogallo |                       |                           |
 
 ## List of unsupported phones
 
@@ -21,7 +21,6 @@ Welcome to the Android-PIN-Bruteforce wiki!
 | LG           | K20         | 2019          | 9.0               | @v1adf         |                         |
 | LG           | Q6          | 2017          | 8.01              | @v1adf         |                         |
 | Motorola     | E6          | 2019          | 9.0               | @v1adf         |                         |
-| Motorola     | G5 Plus     | 2017          | 7.0               | @odorisiogallo |                         |
 | Samsung      | A50         | 2019          | 10.0              | @v1adf         |                         |
 | Samsung      | S7          | 2016          | 8.01              | @v1adf         |                         |
 | Samsung      | S7 Edge     | 2016          | 6.0.1             | @v1adf         |                         |
