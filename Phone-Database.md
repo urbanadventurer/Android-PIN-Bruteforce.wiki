@@ -7,7 +7,7 @@ Welcome to the Android-PIN-Bruteforce wiki!
 | Make          | Model       | Release year  | Android Version   | Tested by    | Config options          | Max Incorrect PINs tested |
 | --------------|-------------|---------------|-------------------|--------------|-------------------------|-------------------------- |
 | Samsung       | S5          | 2014          | 6.0.1             | @urbanadventurer | config.samsung.s5 | 1500                      |
-| Samsung       | S7          | 2016          | 8.01              | @urbanadventurer | config.samsung.s7 | 10                        |
+| Samsung       | S7          | 2016          | 8.01              | @urbanadventurer | config.samsung.s7 | 20                        |
 | Samsung       | J7          | 2015          | 6.01              | @v1adf       |                         |                           |
 | Samsung       | A5          | 2014          | 7.0               | @v1adf       |                         |                           |
 | LG            | Nexus 5     | 2013          | 6.0.1             | @v1adf       |                         |                           |
