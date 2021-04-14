@@ -22,6 +22,7 @@ Welcome to the Android-PIN-Bruteforce wiki!
 | LG           | K20         | 2019          | 9.0               | @v1adf         |                         |
 | LG           | Q6          | 2017          | 8.01              | @v1adf         |                         |
 | Motorola     | E6          | 2019          | 9.0               | @v1adf         |                         |
+| Motorola     | Moto G      | 2013          | 9.0               | @simtcrcom     |                         |
 | Samsung      | A50         | 2019          | 10.0              | @v1adf         |                         |
 | Samsung      | S7 Edge     | 2016          | 6.0.1             | @v1adf         |                         |
 | Samsung      | S8          | 2017          | 9.0               | @v1adf         |                         |
