@@ -13,7 +13,7 @@ Welcome to the Android-PIN-Bruteforce wiki!
 | LG            | Nexus 5     | 2013          | 6.0.1             | @v1adf       |                         |                           |
 | Motorola      | G4 Plus     | 2016          | 7.0               | @urbanadventurer        | config.motorola-moto-g4-plus | 1001                       |
 | Motorola      | G5 Plus     | 2017          | 7.0               | @odorisiogallo | config.motorola-moto-g5-plus  |                           |
-| Xiaomi        | Mi Mix 3    | 2019          | 9.0               | @psyhomb      | config.xiaomi.mi-mix-3  |                           |
+| Xiaomi        | Mi Mix 3    | 2019          | 10.0               | @psyhomb      | config.xiaomi.mi-mix-3  | 65                        |
 
 ## List of unsupported phones
 
