@@ -6,14 +6,15 @@ Welcome to the Android-PIN-Bruteforce wiki!
 
 | Make          | Model       | Release year  | Android Version   | Tested by    | Config options          | Max Incorrect PINs tested |
 | --------------|-------------|---------------|-------------------|--------------|-------------------------|-------------------------- |
-| Samsung       | S5          | 2014          | 6.0.1             | @urbanadventurer | config.samsung.s5 | 1500                      |
-| Samsung       | S7          | 2016          | 8.01              | @urbanadventurer | config.samsung.s7 | 20                        |
+| Samsung       | S5          | 2014          | 6.0.1             | @urbanadventurer | config.samsung.s5 | 1500                        |
+| Samsung       | S7          | 2016          | 8.01              | @urbanadventurer | config.samsung.s7 | 20                          |
 | Samsung       | J7          | 2015          | 6.01              | @v1adf       |                         |                           |
 | Samsung       | A5          | 2014          | 7.0               | @v1adf       |                         |                           |
 | LG            | Nexus 5     | 2013          | 6.0.1             | @v1adf       |                         |                           |
-| Motorola      | G4 Plus     | 2016          | 7.0               | @urbanadventurer        | config.motorola-moto-g4-plus | 1001                       |
-| Motorola      | G5 Plus     | 2017          | 7.0               | @odorisiogallo | config.motorola-moto-g5-plus  |                           |
-| Xiaomi        | Mi Mix 3    | 2019          | 10.0               | @psyhomb      | config.xiaomi.mi-mix-3  | 65                        |
+| Motorola      | G4 Plus     | 2016          | 7.0               | @urbanadventurer        | config.motorola-moto-g4-plus | 1001      |
+| Motorola      | G5 Plus     | 2017          | 7.0               | @odorisiogallo | config.motorola-moto-g5-plus  |                   |
+| Xiaomi        | Mi Mix 3        | 2019          | 10.0               | @psyhomb      | config.xiaomi.mi-mix-3  | 65                  |
+| Xiaomi        | Redmi Note 7    | 2019          | 10.0               | @psyhomb      | config.xiaomi.mi-mix-3  | 12                  |
 
 ## List of unsupported phones
 
