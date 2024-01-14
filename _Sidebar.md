@@ -1,1 +1,2 @@
-https://github.com/urbanadventurer/Android-PIN-Bruteforce.wiki.git
+https://github.com/urbanadventurer/Android-PIN-Bruteforce
+
